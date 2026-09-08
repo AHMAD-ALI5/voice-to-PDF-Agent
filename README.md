@@ -29,7 +29,7 @@ Bash
 pip install speechrecognition reportlab word2number pyaudio
 3. Clone this Repository
 Bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
+git clone https://github.com/AHMAD-ALI5/voice-to-PDF-agent.git
 cd YOUR_REPOSITORY_NAME
 💻 How To Run
 Execute the program directly from your terminal:
